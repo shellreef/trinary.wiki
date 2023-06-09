@@ -1,1 +1,1 @@
-https://github.com/shellreef/trinary.wiki.git
+[_Footer](https://github.com/shellreef/trinary.wiki.git)
