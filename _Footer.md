@@ -1,0 +1,1 @@
+https://github.com/shellreef/trinary.wiki.git
